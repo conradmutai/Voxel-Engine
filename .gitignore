@@ -1,0 +1,5 @@
+*.o
+opengl_app
+voxel_game
+saves/
+.DS_Store
